@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Video Editor — Text to Video, Auto Captions & AI Voiceover</title>
+<meta name="description" content="AI Video Editor: text likhein, AI video banaye, auto captions aur voiceover ke saath. Reels, YouTube aur ads ke liye demo script generator.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0f1e;color:#e8ecf8;line-height:1.55}
+header{background:#0d1330;border-bottom:1px solid #26306b;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:9}
+.logo{font-weight:900;font-size:21px}.logo span{background:linear-gradient(90deg,#7c5cff,#00d4ff);-webkit-background-clip:text;background-clip:text;color:transparent}nav a{color:#e8ecf8;text-decoration:none;margin-left:16px;font-weight:700}
+.cartbtn{background:linear-gradient(90deg,#7c5cff,#00d4ff);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:900;cursor:pointer}
+.wrap{max-width:1140px;margin:auto;padding:22px 16px 50px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;background:radial-gradient(700px 320px at 15% 0%,#2a1e6e,transparent),linear-gradient(135deg,#131a42,#0d2b4d);border:1px solid #26306b;border-radius:22px;padding:36px 30px}
+.hero h1{margin:0 0 12px;font-size:clamp(27px,4.6vw,43px);line-height:1.18}.hero p{font-size:18px;color:#c6cdf2}.hero img{width:100%;height:320px;object-fit:cover;border-radius:16px;border:1px solid #33408a}
+.badge{display:inline-block;background:#ffffff14;border:1px solid #ffffff33;padding:5px 12px;border-radius:999px;font-weight:700;margin:0 6px 8px 0}
+section{background:#121836;border:1px solid #26306b;border-radius:20px;padding:26px;margin:20px 0}h2{margin-top:0;font-size:29px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{border:1px solid #26306b;border-radius:16px;overflow:hidden;background:#0e1430}.card img{width:100%;height:145px;object-fit:cover;display:block}.card div{padding:16px}.card h3{margin:0 0 6px}.card p{color:#c6cdf2;margin:0}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pkg{border:2px solid #26306b;border-radius:18px;padding:22px;background:#0e1430}.pkg.hot{border-color:#00d4ff}.price{font-size:31px;font-weight:900;color:#00d4ff}.sample{background:#5a1d2e;color:#ffb3c2;font-weight:900;border-radius:8px;padding:3px 9px;font-size:13px}
+button{border:0;border-radius:11px;padding:12px 18px;font:inherit;font-weight:900;cursor:pointer;background:linear-gradient(90deg,#7c5cff,#00d4ff);color:#fff}.wa{background:#25d366;color:#08351f}.grey{background:#232c5c;color:#e8ecf8}.small{padding:6px 11px;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:#0e1430;border:1px solid #26306b;border-radius:16px;padding:18px}.step b{font-size:26px;color:#00d4ff}.step p{color:#c6cdf2}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-weight:800;font-size:14px}input,select,textarea{width:100%;padding:12px;border:1px solid #33408a;border-radius:11px;font:inherit;margin-top:5px;background:#0b0f1e;color:#e8ecf8}.full{grid-column:1/-1}
+.note{background:#2a2107;border:1px solid #8a6d1a;color:#ffe9a8;border-radius:13px;padding:15px 17px;margin:18px 0;font-weight:650}
+.scene{background:#0b0f1e;border:1px solid #26306b;border-left:5px solid #7c5cff;border-radius:12px;padding:14px 16px;margin:12px 0}.scene b{color:#00d4ff}.scene p{margin:5px 0;color:#c6cdf2}
+#cartItems li{margin:8px 0}footer{text-align:center;color:#93a0d4;padding:24px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.pkgs,.steps{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.pkgs,.steps,.form{grid-template-columns:1fr}nav a{margin:0 12px 0 0}.hero{padding:26px 20px}}
+</style>
+</head>
+<body>
+<header><div class="logo">🎬 AI <span>Video Editor</span></div><nav><a href="#features">Features</a><a href="#demo">Demo</a><a href="#templates">Templates</a><a href="#plans">Plans</a><a href="#inquiry">Inquiry</a></nav><button class="cartbtn" id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button></header>
+<main class="wrap">
+<div class="hero"><div><h1>AI Video Editor — text likhein, AI video banaye, auto captions aur voiceover ke saath</h1><p>Camera aur mushkil editing software ke baghair Reels, YouTube videos aur product ads banayein. Sirf topic likhein, style chunein — AI script, scenes, captions aur voiceover tayyar kar de.</p><span class="badge">✍️ Text to Video</span><span class="badge">💬 Auto Captions</span><span class="badge">🎙️ Urdu / English Voice</span><span class="badge">📱 Reels & Shorts</span><p><a href="#demo"><button>▶ Demo Try Karein</button></a> <a href="#plans"><button class="grey">Plans Dekhein</button></a></p></div><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="AI video editing on screen"></div>
+<div class="note">ℹ️ Note: Ye sample / demo website hai. Neeche wala demo sirf sample script banata hai — asal AI video rendering is sample mein nahi hoti. Tamam plan prices bhi SAMPLE hain.</div>
+<section id="features"><h2>✨ AI Features</h2><div class="grid" id="featureGrid"></div></section>
+<section id="demo"><h2>🎬 Mini Demo — Script Banaein</h2><p>Apni video ka topic ya script likhein, style aur duration chunein, phir <b>Script Banaein</b> dabayein. Scene-by-scene sample script ban jayega jo aap copy kar sakte hain.</p>
+<form id="demoForm" class="form">
+<label class="full">Video Ka Topic / Script *<textarea id="dTopic" rows="3" required placeholder="e.g. Meri clothing shop par winter sale — sweaters par 30% off, sirf is haftay"></textarea></label>
+<label>Style Select Karein<select id="dStyle"><option value="Reels / Shorts">📱 Reels / Shorts (9:16)</option><option value="YouTube Video">▶️ YouTube Video (16:9)</option><option value="Product Ad">🛍️ Product Ad</option></select></label>
+<label>Duration<select id="dDur"><option value="30">30 seconds</option><option value="60" selected>60 seconds</option><option value="120">2 minutes</option></select></label>
+<label>Voiceover Language<select id="dLang"><option>Urdu</option><option>English</option><option>Roman Urdu</option></select></label>
+<label>Captions<select id="dCap"><option>Auto Captions ON</option><option>Urdu → English Translation Captions</option><option>Captions OFF</option></select></label>
+<div class="full"><button type="submit">✨ Script Banaein</button> <button type="button" class="grey" id="copyBtn" style="display:none">📋 Script Copy Karein</button></div>
+</form>
+<div id="scriptOut"></div>
+<div class="note">⚠️ Ye demo script hai — asal AI video rendering, voiceover recording aur download is sample website mein nahi hota. Asal app mein yahi script AI video mein badal jayega.</div></section>
+<section id="templates"><h2>🎞️ Templates</h2><p>Har kaam ke liye tayyar template — bas text aur photos badlein, video tayyar.</p><div class="grid" id="templateGrid" style="grid-template-columns:repeat(5,1fr)"></div></section>
+<section id="plans"><h2>💰 Plans <span class="sample">SAMPLE PRICES</span></h2><p>Monthly plans. Pasandida plan cart mein add karein, phir inquiry form bhar dein.</p><div class="pkgs" id="pkgGrid"></div></section>
+<section id="cart"><h2>🛒 Aap Ka Cart</h2><ul id="cartItems"></ul><p id="cartEmpty">Cart khaali hai. Upar plans mein se koi plan Add to Cart karein.</p><p style="font-size:19px"><b>Total (SAMPLE): <span id="cartTotal">Rs 0</span> / month</b></p><button id="checkoutBtn">Inquiry Bhejein (Form Par Jayein)</button></section>
+<section><h2>🔄 Kaam Kese Hota Hai</h2><div class="steps">
+<div class="step"><b>1️⃣</b><h3>Script Likhein</h3><p>Video ka topic ya poora script Roman Urdu, Urdu ya English mein likh dein.</p></div>
+<div class="step"><b>2️⃣</b><h3>Style Chunein</h3><p>Reels, YouTube ya Ad — template aur duration select karein, AI scenes bana dega.</p></div>
+<div class="step"><b>3️⃣</b><h3>Voice & Captions</h3><p>AI voiceover (Urdu/English) aur auto captions khud lag jayenge, translation ke saath bhi.</p></div>
+<div class="step"><b>4️⃣</b><h3>Download / Share</h3><p>Video download karke Facebook, Instagram, TikTok ya YouTube par share karein.</p></div></div></section>
+<section id="inquiry"><h2>📩 Inquiry Form</h2><p>Form bhar dein — ye sample form hai, data kahin send nahi hota. WhatsApp button dabane par sample notice aayega.</p>
+<form id="inqForm" class="form">
+<label>Aap Ka Naam *<input id="iName" required placeholder="e.g. Ahmed Khan"></label>
+<label>Mobile Number *<input id="iMobile" required placeholder="e.g. 03xx-xxxxxxx"></label>
+<label class="full">Plan Select Karein<select id="iPkg"><option>Free Plan</option><option>Creator Plan</option><option>Pro Plan</option></select></label>
+<div class="full"><button type="submit">Inquiry Submit Karein</button> <button type="button" class="wa" id="waBtn">💬 WhatsApp Par Baat Karein</button></div>
+</form><p id="inqDone" style="display:none;font-weight:800;color:#7dffc4"></p></section>
+</main>
+<footer>AI Video Editor — text likhein, AI video banaye, auto captions aur voiceover ke saath.<br>Sample website: demo script only, tamam prices SAMPLE hain.</footer>
+<script>
+var FALLBACK='https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80';
+var IMG=function(id){return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=800&q=80'};
+function card(s){return '<div class="card"><img src="'+s[2]+'" alt="'+s[0]+'" loading="lazy" onerror="this.onerror=null;this.src=\''+FALLBACK+'\'"><div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div></div>'}
+var features=[
+['✍️ Text to Video','Sirf topic ya script likhein — AI scenes, visuals aur video ka poora khaka bana dega.',IMG('photo-1536240478700-b869070f9279')],
+['💬 Auto Captions / Subtitles','Boli hui baat khud captions mein badal jaye — Reels aur Shorts ke liye lazmi feature.',IMG('photo-1492619375914-88005aa9e8fb')],
+['🎙️ AI Voiceover (Urdu / English)','Apni awaz record kiye baghair Urdu ya English voiceover, mard ya aurat ki awaz mein.',IMG('photo-1598550476439-6847785fcea6')],
+['🖼️ Background Remove','Video ka background ek click mein hatayein ya badlein — green screen ki zaroorat nahi.',IMG('photo-1516035069371-29a1b244cc32')],
+['✂️ Auto Reels / Shorts Cut','Lambi video se best hissay khud kat kar chhoti Reels aur Shorts ban jayein.',IMG('photo-1611162617213-7d7a39e9b1d7')],
+['🎯 AI Thumbnail','YouTube ke liye click karne par majboor karne wala thumbnail AI khud design kare.',IMG('photo-1611162616305-c69b3fa7fbe0')],
+['🎵 Music / Sound Effects','Video ke mood ke hisaab se background music aur sound effects auto lag jayein.',IMG('photo-1478737270239-2f02b77fc618')],
+['🌐 Urdu → English Translation Captions','Urdu video par English captions — taake video Pakistan se bahar bhi samjhi jaye.',IMG('photo-1456513080510-7bf3a84b82f8')]];
+document.getElementById('featureGrid').innerHTML=features.map(card).join('');
+var templates=[
+['📱 Reels Template','9:16 vertical, tez cuts aur bare captions — TikTok/Reels ke liye.',IMG('photo-1611162617213-7d7a39e9b1d7')],
+['▶️ YouTube Template','16:9, intro, chapters aur end screen ke saath lambi videos.',IMG('photo-1611162616305-c69b3fa7fbe0')],
+['🛍️ Product Ad Template','Product ki qeemat, offer aur WhatsApp order button wala ad.',IMG('photo-1441986300917-64674bd600d8')],
+['💍 Wedding Template','Shaadi ki photos/video par romantic music aur naam wale titles.',IMG('photo-1519741497674-611481863552')],
+['🎓 Education Template','Lesson videos: headings, points aur saaf captions students ke liye.',IMG('photo-1503676260728-1c00da094a0b')]];
+document.getElementById('templateGrid').innerHTML=templates.map(card).join('');
+var plans=[
+{name:'Free Plan',price:0,hot:false,items:['5 videos / month','720p download','Auto captions','Watermark ke saath']},
+{name:'Creator Plan',price:1499,hot:true,items:['50 videos / month','1080p download, watermark nahi','Urdu + English voiceover','Auto Reels cut + AI thumbnail']},
+{name:'Pro Plan',price:3999,hot:false,items:['Unlimited videos','4K download','Background remove + translation captions','Priority rendering + support']}];
+var cart=[];
+function fmt(n){return n===0?'Rs 0 (Free)':'Rs '+n.toLocaleString('en-PK')}
+document.getElementById('pkgGrid').innerHTML=plans.map(function(p,i){return '<div class="pkg'+(p.hot?' hot':'')+'"><span class="sample">SAMPLE PRICE</span>'+(p.hot?' <span class="sample" style="background:#0d3a4d;color:#9be9ff">POPULAR</span>':'')+'<h3>'+p.name+'</h3><div class="price">'+fmt(p.price)+'<small style="font-size:15px;color:#93a0d4"> / month</small></div><ul>'+p.items.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><button onclick="addCart('+i+')">🛒 Add to Cart</button></div>'}).join('');
+function renderCart(){
+ document.getElementById('cartCount').textContent=cart.length;
+ document.getElementById('cartEmpty').style.display=cart.length?'none':'block';
+ document.getElementById('cartItems').innerHTML=cart.map(function(p,i){return '<li><b>'+p.name+'</b> — '+fmt(p.price)+' / month (SAMPLE) <button class="small grey" onclick="removeCart('+i+')">Remove</button></li>'}).join('');
+ document.getElementById('cartTotal').textContent=fmt(cart.reduce(function(a,p){return a+p.price},0));}
+window.addCart=function(i){cart.push(plans[i]);renderCart();document.getElementById('iPkg').value=plans[i].name;document.getElementById('cart').scrollIntoView({behavior:'smooth'});};
+window.removeCart=function(i){cart.splice(i,1);renderCart();};
+document.getElementById('cartBtn').onclick=function(){document.getElementById('cart').scrollIntoView({behavior:'smooth'})};
+document.getElementById('checkoutBtn').onclick=function(){document.getElementById('inquiry').scrollIntoView({behavior:'smooth'})};
+var lastScript='';
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+document.getElementById('demoForm').onsubmit=function(e){e.preventDefault();
+ var topic=document.getElementById('dTopic').value.trim();
+ if(!topic){alert('Pehle video ka topic ya script likhein.');return}
+ var style=document.getElementById('dStyle').value,dur=+document.getElementById('dDur').value,lang=document.getElementById('dLang').value,cap=document.getElementById('dCap').value;
+ var n=dur===30?3:(dur===60?5:8),per=Math.round(dur/n);
+ var hooks=['Rukain! Ye video aap ke liye hai —','Kya aap ko pata hai?','Sirf chand seconds mein samjhein:'];
+ var bodies=['Ab asal baat: '+topic,'Is ki sab se khaas baat ye hai ke ye aap ka waqt aur paisa dono bachata hai.','Dekhein kitna asaan hai — koi mushkil setup nahi, bas shuru karein.','Log isay pasand kar rahe hain, aur wajah saaf hai: quality aur asaani.','Agar aap bhi ye chahte hain to dair na karein, mauqa mehdood hai.','Har step simple hai, beginner bhi asaani se kar sakta hai.'];
+ var scenes=[];
+ for(var i=0;i<n;i++){
+  var vo=i===0?hooks[topic.length%hooks.length]+' '+topic:(i===n-1?'To phir dair kis baat ki? Abhi action lein aur apni video share karein. Shukriya!':bodies[(i-1)%bodies.length]);
+  var vis=style.indexOf('Reels')===0?'Vertical 9:16 close-up shot, bara bold text screen par':(style.indexOf('YouTube')===0?'Wide 16:9 shot, title aur points screen par':'Product ka saaf shot, qeemat/offer ka banner');
+  scenes.push({t:(i*per)+'–'+((i+1)*per)+' sec',vo:vo,vis:vis});}
+ lastScript='AI Video Editor — Sample Script\nTopic: '+topic+'\nStyle: '+style+' | Duration: '+dur+' seconds | Voice: '+lang+' | Captions: '+cap+'\n\n'+scenes.map(function(s,i){return 'Scene '+(i+1)+' ('+s.t+')\nVisual: '+s.vis+'\nVoiceover ('+lang+'): '+s.vo+'\nCaption: '+s.vo}).join('\n\n')+'\n\nNote: Ye demo script hai, asal AI video rendering is sample mein nahi hoti.';
+ document.getElementById('scriptOut').innerHTML='<h3>🎬 Aap Ka Sample Script — '+esc(style)+', '+dur+' seconds, Voice: '+esc(lang)+'</h3>'+scenes.map(function(s,i){return '<div class="scene"><b>Scene '+(i+1)+' ('+s.t+')</b><p>🎥 Visual: '+esc(s.vis)+'</p><p>🎙️ Voiceover ('+esc(lang)+'): '+esc(s.vo)+'</p><p>💬 Caption: '+esc(s.vo)+'</p></div>'}).join('');
+ document.getElementById('copyBtn').style.display='';
+ document.getElementById('scriptOut').scrollIntoView({behavior:'smooth'});};
+document.getElementById('copyBtn').onclick=function(){var b=this;
+ function done(){b.textContent='✅ Copy Ho Gaya!';setTimeout(function(){b.textContent='📋 Script Copy Karein'},2000)}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastScript).then(done,function(){alert(lastScript)})}else{alert(lastScript)}};
+document.getElementById('waBtn').onclick=function(){alert('SAMPLE NOTICE: Ye sample website hai, is liye WhatsApp chat nahi khulegi aur koi number yahan nahi diya gaya. Asal website mein yahan aap ka apna WhatsApp number lagaya jayega.');};
+document.getElementById('inqForm').onsubmit=function(e){e.preventDefault();
+ var n=document.getElementById('iName').value.trim(),m=document.getElementById('iMobile').value.trim();
+ if(!n||!m){alert('Naam aur mobile number lazmi hain.');return}
+ var d=document.getElementById('inqDone');d.style.display='block';
+ d.textContent='✅ Shukriya '+n+'! Aap ki inquiry mil gayi hai (SAMPLE — ye data kahin send nahi hua). Plan: '+document.getElementById('iPkg').value+(cart.length?' | Cart total (SAMPLE): '+fmt(cart.reduce(function(a,p){return a+p.price},0))+' / month':'');};
+renderCart();
+</script>
+</body>
+</html>
